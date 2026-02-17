@@ -1,5 +1,17 @@
 <%-include("layout/header")%>
 <main>
-    <p>This is Register page</p>
+    <h1>This is Register page</h1>
+    <form action="/register" method="POST">
+        <diV>
+            <label for="username">Username:</label>
+            <input type="text" name="username" id="username" placeholder="Username" required>
+        </diV>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password" placeholder="Password" required>
+        </div>
+        
+        <button type="submit">Register</button>
+    </form>
 </main>
 <%-include("layout/footer")%>
